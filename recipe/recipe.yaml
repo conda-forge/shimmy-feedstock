@@ -13,7 +13,7 @@ source:
   sha256: cd12c222393efdc4df8292e4419f11fef16000379267746e6c45b515317822d4
 
 build:
-  number: 0
+  number: 1
   noarch: python
 
 outputs:
