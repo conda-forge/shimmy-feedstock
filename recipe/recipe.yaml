@@ -160,7 +160,7 @@ outputs:
         - python ${{ python_min }}.*
         - setuptools
       run:
-        - python
+        - python >=${{ python_min }}
         - ${{ pin_subpackage('shimmy', exact=True) }}
         - dm-control >=1.0.10
         - pettingzoo >=1.22.4
@@ -192,7 +192,7 @@ outputs:
         - python ${{ python_min }}.*
         - setuptools
       run:
-        - python
+        - python >=${{ python_min }}
         - ${{ pin_subpackage('shimmy', exact=True) }}
         - open_spiel >=1.2
         - pettingzoo >=1.22.4
@@ -255,7 +255,7 @@ outputs:
         - python ${{ python_min }}.*
         - setuptools
       run:
-        - python
+        - python >=${{ python_min }}
         - ${{ pin_subpackage('shimmy', exact=True) }}
         - bsuite >=0.3.5
     tests:
