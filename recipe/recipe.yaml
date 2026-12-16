@@ -49,7 +49,11 @@ outputs:
   - package:
       name: ${{ name|lower }}-all
     build:
+      # All optional extras (shimmy-gym, atari, imageio, dm-control, openspiel,
+      # meltingpot, bsuite) are currently skipped or unavailable, so shimmy-all
+      # has nothing left to aggregate. Re-enable once at least one extra works.
       noarch: python
+      skip: true
     requirements:
       host:
         - python ${{ python_min }}.*
