@@ -67,7 +67,9 @@ outputs:
   - package:
       name: ${{ name|lower }}-gym
     build:
+      # Gym is not supported on python 3.11+
       noarch: python
+      skip: true
     requirements:
       host:
         - python ${{ python_min }}.*
